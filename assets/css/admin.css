@@ -1,0 +1,35 @@
+/* Tivy Add-ons Matrix for YITH Product Add-Ons — admin styles */
+
+.tivy-aom .tw-sub { font-size: 12px; font-weight: 400; color: #787c82; margin-left: 6px; }
+.tivy-aom .tw-filters { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; margin: 14px 0; }
+.tivy-aom .tw-filters label { display: inline-flex; gap: 6px; align-items: center; }
+.tivy-aom .tw-legend span { font-weight: 700; }
+
+.tivy-aom .tw-scroll { overflow: auto; max-height: 75vh; border: 1px solid #c3c4c7; background: #fff; }
+.tivy-aom .tw-matrix { border-collapse: separate; border-spacing: 0; font-size: 12px; }
+.tivy-aom .tw-matrix th,
+.tivy-aom .tw-matrix td { border-right: 1px solid #f0f0f1; border-bottom: 1px solid #f0f0f1; padding: 3px 5px; text-align: center; }
+.tivy-aom .tw-matrix thead th { position: sticky; top: 0; background: #f6f7f7; z-index: 2; vertical-align: bottom; }
+.tivy-aom .tw-matrix .tw-pcol { position: sticky; left: 0; background: #fff; text-align: left; z-index: 1; min-width: 260px; max-width: 340px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 400; }
+.tivy-aom .tw-matrix thead .tw-pcol { z-index: 3; background: #f6f7f7; font-weight: 600; }
+.tivy-aom .tw-matrix .tw-r span { writing-mode: vertical-rl; transform: rotate(180deg); display: inline-block; max-height: 190px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 400; }
+.tivy-aom .tw-matrix tbody tr:hover td,
+.tivy-aom .tw-matrix tbody tr:hover th { background: #f0f6fc; }
+
+.tivy-aom .tw-n { color: #787c82; }
+.tivy-aom .tw-direct { color: #007017; }
+.tivy-aom .tw-cat { color: #2271b1; }
+.tivy-aom .tw-tag { color: #8c5fbf; }
+.tivy-aom .tw-all { color: #996800; }
+.tivy-aom .tw-excluded { color: #d63638; background: #fcf0f1; }
+.tivy-aom .tw-off { opacity: .45; }
+.tivy-aom .tw-muted td { opacity: .55; }
+
+.tivy-aom .tw-kv th { width: 170px; }
+.tivy-aom .tw-cols { columns: 3 280px; }
+.tivy-aom .tw-break { word-break: break-all; }
+
+.tivy-aom .tw-lvl { width: 80px; }
+.tivy-aom .tw-lvl-error { color: #d63638; font-weight: 700; }
+.tivy-aom .tw-lvl-warn { color: #996800; font-weight: 600; }
+.tivy-aom .tw-lvl-info { color: #787c82; }
